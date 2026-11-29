@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+4:"/showroom-preview/_next/static/chunks/1gclpaineob5l.js"
+5:I[83814,["$4"],"default"]
+6:I[88017,["$4"],"default"]
+a:I[21427,["$4"],"OutletBoundary"]
+b:"$Sreact.suspense"
+d:"ViewportBoundary"
+e:I[21427,["$4"],"$d"]
+10:"MetadataBoundary"
+11:I[21427,["$4"],"$10"]
+13:I[64012,["$4"],"default",1]
+:HL["/showroom-preview/_next/static/chunks/1pfkr_anhszca.css","style"]
+:HL["/showroom-preview/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/showroom-preview/_next/static/media/3146272aa7a4924e-s.p.21se6xk6bxqs6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/showroom-preview/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+7:X
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",[["$","script","script-0",{"src":"/showroom-preview/_next/static/chunks/18l8gmdbw-4q_.js","async":true,"nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+3:[["children",{"s":"channels","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","channels",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/showroom-preview/_next/static/chunks/1pfkr_anhszca.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/showroom-preview/_next/static/chunks/1gclpaineob5l.js","async":true,"nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[["$","link","0",{"rel":"stylesheet","href":"/showroom-preview/_next/static/chunks/1pfkr_anhszca.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Lh8MQbRPcu463n1DJiahE"}
+7:C
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+14:I[73635,["$4"],"ToastProvider"]
+15:I[37129,["$4"],"AppHeader"]
+16:"/showroom-preview/_next/static/chunks/18l8gmdbw-4q_.js"
+17:I[38435,["$4","$16"],"ChannelsClient"]
+18:I[80563,["$4"],"IconMark"]
+2:["$","html",null,{"lang":"fa","dir":"rtl","className":"T19VSG_variable _8Li5zG_variable KMVp5G_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col font-sans bg-background text-foreground selection:bg-red-600 selection:text-white","children":["$","$L14",null,{"children":[["$","$L15",null,{"dealershipName":"نمایشگاه دموی اتولیستر"}],["$","div",null,{"className":"flex-1 flex flex-col min-h-0","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]}]
+9:["$","$L17",null,{"dealershipName":"نمایشگاه دموی اتولیستر","initialChannels":[{"channel":"BAMA","phone":"09120001234","isConnected":true},{"channel":"DIVAR","phone":"09120001111","isConnected":true},{"channel":"TELEGRAM","phone":null,"isConnected":false}]}]
+c:null
+12:[["$","title","0",{"children":"سامانه مدیریت و انتشار هوشمند آگهی خودرو | نمایشگاه دموی اتولیستر"}],["$","meta","1",{"name":"description","content":"مدیریت یکپارچه موجودی و انتشار خودکار خودرو در دیوار، باما و تلگرام"}],["$","link","2",{"rel":"icon","href":"/showroom-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L18","3",{}]]
